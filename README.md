@@ -81,6 +81,3 @@ Varsayılan olarak indirme klasörü sisteminizin `İndirilenler (Downloads)` kl
 ```
 
 ---
-
-## 📜 Lisans
-Bu proje açık kaynaklıdır ve kişisel kullanım amaçlı geliştirilmiştir.
